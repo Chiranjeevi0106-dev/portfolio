@@ -29,9 +29,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <ProfileCard />
           <main>{children}</main>
         </div>
-        <footer>
-          Design based on <a href="https://www.framer.com/marketplace/templates/sawad/" target="_blank" rel="noopener">Sawad</a> by Mejed Alkoutaini
-        </footer>
       </body>
     </html>
   );

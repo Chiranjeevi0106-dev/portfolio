@@ -119,9 +119,6 @@ article h2 { margin-top: 3rem; font-size: 1.625rem; font-weight: 600; }
 .stack { margin-top: .75rem; color: var(--muted); font-size: 1.125rem; }
 .next { display: block; margin: 3rem -1rem 0; }
 
-footer { padding: 1rem 1.5rem 2.5rem; color: var(--muted); font-size: .9rem; text-align: center; }
-footer a { color: var(--orange); }
-
 /* Tablet and phone: one centred column, card first */
 @media (max-width: 60rem) {
   .layout { grid-template-columns: minmax(0, 43.5rem); gap: 2.5rem; padding: 6.5rem 1.25rem 3rem; }
