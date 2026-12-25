@@ -18,7 +18,3 @@ Then open http://localhost:3000.
 | Name, title, contacts, numbers, experience | `src/data/profile.ts` |
 | Projects | `src/data/projects.ts` and `public/images` |
 | Tools | `src/data/tools.ts` |
-
-## Credit
-
-The design is based on [Sawad](https://www.framer.com/marketplace/templates/sawad/), a free Framer template by Mejed Alkoutaini. I rebuilt it in code for this site.
